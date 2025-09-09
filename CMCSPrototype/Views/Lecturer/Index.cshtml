@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Lecturer Claim Submission";
+}
+
+<div class="container mt-4">
+    <h2 class="text-primary">Lecturer Claim Submission</h2>
+    <form class="shadow p-4 bg-light rounded">
+        <div class="mb-3">
+            <label class="form-label fw-bold">Hours Worked</label>
+            <input type="number" class="form-control" placeholder="Enter hours worked">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-bold">Hourly Rate</label>
+            <input type="number" class="form-control" placeholder="Enter hourly rate">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-bold">Notes</label>
+            <textarea class="form-control" rows="3" placeholder="Additional notes"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-bold">Upload Supporting Document</label>
+            <input class="form-control" type="file">
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Submit Claim</button>
+    </form>
+
+    <hr class="my-4" />
+
+    <h4 class="text-secondary">Claim Status</h4>
+    <div class="alert alert-info">Current Status: Pending</div>
+</div>
